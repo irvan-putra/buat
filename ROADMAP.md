@@ -25,6 +25,8 @@ One line per item. The issues carry the detail; this file is the state of the si
 
 - **Python page from feedback**: an ORM row (SQLModel, SQLAlchemy) and an AutoML row (AutoGluon, FLAML, AutoKeras, TPOT), with TensorFlow added to Deep learning. Issues #14 and #15.
 
+- **Python page, Developer card**: a Database migration row (Alembic) and a CLI row (Typer and Click, since Typer is built on Click). Issue #16.
+
 ## What is open
 
 - Nothing yet. The next change starts as an issue here.
