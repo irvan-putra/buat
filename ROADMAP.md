@@ -23,6 +23,8 @@ One line per item. The issues carry the detail; this file is the state of the si
 
 - **Each page names its own community**: JVM Indonesia, Python Indonesia and Jakarta Linux Users Group, one muted line under the address line with the group's own Telegram link. Issues #12 and #13.
 
+- **Python page from feedback**: an ORM row (SQLModel, SQLAlchemy) and an AutoML row (AutoGluon, FLAML, AutoKeras, TPOT), with TensorFlow added to Deep learning. Issues #14 and #15.
+
 ## What is open
 
 - Nothing yet. The next change starts as an issue here.
