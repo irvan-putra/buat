@@ -27,6 +27,8 @@ One line per item. The issues carry the detail; this file is the state of the si
 
 - **Python page, Developer card**: a Database migration row (Alembic) and a CLI row (Typer and Click, since Typer is built on Click). Issue #16.
 
+- **Python page, Researcher card**: Polars added to the Analyze row. Issue #17.
+
 ## What is open
 
 - Nothing yet. The next change starts as an issue here.
