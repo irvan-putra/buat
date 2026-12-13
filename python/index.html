@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=1400">
+<meta name="color-scheme" content="light dark">
+<title>Python Bisa Buat Apa?</title>
+<style>
+:root{--bg:#fff;--fg:#000;--card:#fff;--bd:#000;--link:#0000c8;--mute:#222}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#000;--fg:#fff;--card:#000;--bd:#fff;--link:#ffe14d;--mute:#ddd}}
+:root[data-theme=dark]{--bg:#000;--fg:#fff;--card:#000;--bd:#fff;--link:#ffe14d;--mute:#ddd;color-scheme:dark}
+:root[data-theme=light]{color-scheme:light}
+.tg{text-align:center;margin:1.2em 0 0}
+.tg button{font:inherit;font-size:.7em;font-weight:600;color:var(--fg);background:var(--card);border:3px solid var(--bd);border-radius:999px;padding:.35em 1.1em;cursor:pointer}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:600 clamp(18px,2.4vw,30px)/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:3vmin;min-width:1400px}
+nav{font-size:.6em;font-weight:500;margin-bottom:1em}
+a{color:var(--link);text-underline-offset:.15em}
+h1{font-size:clamp(32px,6vw,76px);margin:.2em 0 .1em;line-height:1.05}
+p.sub{margin:0 0 1em;color:var(--mute);font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:3vmin}
+.card{border:4px solid var(--bd);border-radius:16px;padding:2.5vmin;background:var(--card)}
+.card b{display:block;font-size:1.25em}
+ul{margin:.5em 0 0;padding-left:1.1em;font-weight:500;font-size:.75em}li{margin:.3em 0}
+.n{color:var(--mute);font-weight:500;font-size:.75em}
+.ai-disclosure{font:14px/1.5 system-ui,sans-serif;text-align:center;padding:12px 16px;margin:24px auto 0;max-width:70ch;color:var(--mute)}
+</style>
+<script>var t='dark';try{var x=localStorage.getItem('theme');if(x==='light'||x==='dark')t=x}catch(e){}document.documentElement.dataset.theme=t</script></head><body>
+<main>
+<nav><a href="../">buat</a> &middot; <b>python</b> &middot; <a href="../jvm/">jvm</a> &middot; <a href="../linux/">linux</a></nav>
+<h1>Python Bisa Buat Apa?</h1>
+<p>Karir &amp; hobi dari satu skill yang sama. <a href="https://vanipy.com/buat">vanipy.com/buat</a></p>
+<p class="n">* External platform, used from Python through a client.</p>
+<div class="grid">
+<section class="card"><b>Developer</b>
+<ul>
+<li>Reproducible environments: <a href="https://docs.astral.sh/uv/">uv</a>, <a href="https://mise.jdx.dev/lang/python.html">mise</a></li>
+<li>Backend services: <a href="https://docs.djangoproject.com/en/stable/intro/overview/">Django</a>, <a href="https://flask.palletsprojects.com">Flask</a>, <a href="https://fastapi.tiangolo.com">FastAPI</a>, <a href="https://cherrypy.dev">CherryPy</a></li>
+<li>Frontend web: <a href="https://reflex.dev">Reflex</a>, <a href="https://streamlit.io">Streamlit</a>, <a href="https://www.gradio.app">Gradio</a></li>
+<li>Apps: <a href="https://kivy.org">Kivy</a>, <a href="https://beeware.org">BeeWare</a>, <a href="https://doc.qt.io/qtforpython-6/">PySide6</a>, <a href="https://docs.python.org/3/library/tkinter.html">Tkinter</a>, <a href="https://flet.dev">Flet</a></li>
+<li>Workflow: <a href="https://airflow.apache.org">Airflow</a>, <a href="https://mlflow.org">MLflow</a>, <a href="https://docs.prefect.io/">Prefect</a>, <a href="https://kedro.org/">Kedro</a></li>
+<li>Infra scripts: <a href="https://www.pulumi.com/docs/languages-sdks/python/">Pulumi</a>*, <a href="https://pypi.org/project/ansible-core/">Ansible</a>, <a href="https://pyinfra.com/">pyinfra</a>, <a href="https://www.fabfile.org/">Fabric</a></li>
+<li>Parameter optimization: <a href="https://ax.dev">Ax</a>, <a href="https://github.com/optuna/optuna">Optuna</a></li>
+<li>Science: <a href="https://numpy.org">NumPy</a>, <a href="https://scipy.org">SciPy</a>, <a href="https://scientific-python.org/specs/core-projects/">Scientific Python</a></li>
+<li>Embedded: <a href="https://micropython.org">MicroPython</a>, <a href="https://circuitpython.org">CircuitPython</a></li>
+<li>Robotics: <a href="https://docs.ros.org/en/lyrical/ROS-Framework/About-Client-Libraries.html#the-rclpy-package">rclpy</a>*, <a href="https://github.com/bulletphysics/bullet3#pybullet">PyBullet</a>, <a href="https://mujoco.readthedocs.io/en/stable/python.html">MuJoCo</a></li>
+<li>Testing: <a href="https://docs.pytest.org">pytest</a>, <a href="https://github.com/python-tap/tappy">tappy</a>, <a href="https://pypi.org/project/pytest-vtestify/">pytest-vtestify</a>, <a href="https://github.com/idejongkok/pyxelator">pyxelator</a></li>
+<li>Security scanning: <a href="https://bandit.readthedocs.io">Bandit</a>, <a href="https://pypi.org/project/pip-audit/">pip-audit</a>, <a href="https://github.com/semgrep/semgrep">Semgrep</a></li>
+<li>Web pentesting: <a href="https://sqlmap.org">sqlmap</a>, <a href="https://github.com/zaproxy/zap-api-python">OWASP ZAP</a>*, <a href="https://mitmproxy.org">mitmproxy</a></li>
+<li>Network: <a href="https://docs.pwntools.com">pwntools</a>, <a href="https://scapy.net">Scapy</a>, <a href="https://sigmahq-pysigma.readthedocs.io">pySigma</a>, <a href="https://github.com/wazuh/wazuh">Wazuh</a>, <a href="https://github.com/oisf/suricata">Suricata</a></li>
+<li>Bots: <a href="https://python-telegram-bot.org">python-telegram-bot</a>*, <a href="https://discordpy.readthedocs.io">discord.py</a>*, <a href="https://py.delta.chat/jsonrpc/intro.html">Delta Chat</a>*</li>
+</ul></section>
+<section class="card"><b>Researcher</b>
+<ul>
+<li>Discover problems: <a href="https://github.com/flack0x/trendspyg">trendspyg</a>*, <a href="https://github.com/MaartenGr/BERTopic">BERTopic</a>, <a href="https://github.com/MarshalX/atproto">atproto</a>*</li>
+<li>Finding papers: <a href="https://github.com/lukasschwab/arxiv.py">arxiv.py</a>*, <a href="https://semanticscholar.readthedocs.io">Semantic Scholar</a>*, <a href="https://github.com/nlesc/litstudy/">litstudy</a></li>
+<li>Screening: <a href="https://pyzotero.readthedocs.io">pyzotero</a>*, <a href="https://github.com/Proportione/prisma">PRISMA toolkit</a>, <a href="https://pysyrev.readthedocs.io/en/latest/index.html">pysyrev</a></li>
+<li>Archive and cite: <a href="https://inveniordm.docs.cern.ch/">InvenioRDM</a>, <a href="https://pybtex.org/">pybtex</a>, <a href="https://github.com/citation-file-format/cffconvert">cffconvert</a></li>
+<li>Manuscript management: <a href="https://github.com/manubot/manubot">Manubot</a>, <a href="https://github.com/JessicaTegner/pypandoc">pypandoc</a></li>
+<li>Narrative: <a href="https://github.com/marimo-team/marimo">marimo</a>, <a href="https://jupyterbook.org">Jupyter Book</a>, <a href="https://github.com/jupytext/jupytext">Jupytext</a></li>
+<li>Create hypothesis: <a href="https://www.statsmodels.org/stable/index.html">statsmodels</a>, <a href="https://pingouin-stats.org">Pingouin</a></li>
+<li>Design experiment: <a href="https://pypi.org/project/pyDOE3/">pyDOE3</a>, <a href="https://github.com/statease/dexpy">dexpy</a>, <a href="https://github.com/sebhaan/DoEgen">DoEgen</a></li>
+<li>Collect data: <a href="https://www.crummy.com/software/BeautifulSoup/bs4/doc/">BeautifulSoup</a>, <a href="https://scrapy.org">Scrapy</a>, <a href="https://trafilatura.readthedocs.io">Trafilatura</a>, <a href="https://pypdf.readthedocs.io">pypdf</a></li>
+<li>Clean &amp; explore data: <a href="https://pyjanitor-devs.github.io/pyjanitor/">pyjanitor</a>, <a href="https://github.com/fbdesignpro/sweetviz">Sweetviz</a>, <a href="https://github.com/man-group/dtale">D-Tale</a></li>
+<li>Labeling: <a href="https://github.com/HumanSignal/label-studio">Label Studio</a>, <a href="https://github.com/cvat-ai/cvat">CVAT</a>, <a href="https://doccano.github.io/doccano/">Doccano</a>, <a href="https://github.com/argilla-io/argilla">Argilla</a></li>
+<li>Track: <a href="https://github.com/iterative/dvc">DVC</a>, <a href="https://github.com/tensorflow/tensorboard">TensorBoard</a>, <a href="https://github.com/wandb/wandb">Weights &amp; Biases</a>*</li>
+<li>Analyze: <a href="https://pandas.pydata.org">Pandas</a>, <a href="https://seaborn.pydata.org">Seaborn</a>, <a href="https://plotly.com/python/">Plotly</a>, <a href="https://matplotlib.org">Matplotlib</a>, <a href="https://duckdb.org/">DuckDB</a></li>
+<li>Geospatial analysis: <a href="https://geopandas.org">GeoPandas</a>, <a href="https://osmnx.readthedocs.io">OSMnx</a></li>
+<li>Map visualization: <a href="https://python-visualization.github.io/folium/">Folium</a>, <a href="https://cartopy.readthedocs.io">Cartopy</a>, <a href="https://github.com/opengeos/leafmap">leafmap</a></li>
+</ul></section>
+<section class="card"><b>AI Builder</b>
+<ul>
+<li>Platforms: <a href="https://github.com/huggingface/huggingface_hub">HuggingFace</a>*, <a href="https://docs.roboflow.com">Roboflow</a>*, <a href="https://github.com/Kaggle/kaggle-api">Kaggle</a>*</li>
+<li>Machine learning: <a href="https://scikit-learn.org">scikit-learn</a>, <a href="https://github.com/dmlc/xgboost">XGBoost</a>, <a href="https://github.com/lightgbm-org/LightGBM">LightGBM</a></li>
+<li>Deep learning: <a href="https://pytorch.org">PyTorch</a>, <a href="https://docs.jax.dev/en/latest/">JAX</a>, <a href="https://keras.io/getting_started/">Keras</a></li>
+<li>Fine-tuning: <a href="https://github.com/unslothai/unsloth">Unsloth</a>, <a href="https://github.com/axolotl-ai-cloud/axolotl">Axolotl</a>, <a href="https://github.com/huggingface/trl">TRL</a></li>
+<li>Content generation: <a href="https://pypi.org/project/diffusers/">diffusers</a>, <a href="https://github.com/Comfy-Org/ComfyUI">ComfyUI</a></li>
+<li>Computer vision: <a href="https://docs.ultralytics.com/usage/python/">YOLO</a>, <a href="https://docs.ultralytics.com/models/fast-sam">FastSAM</a>, <a href="https://github.com/PaddlePaddle/PaddleOCR">PaddleOCR</a></li>
+<li>Speech recognition: <a href="https://github.com/m-bain/whisperX">WhisperX</a>, <a href="https://github.com/alphacep/vosk-api">Vosk</a></li>
+<li>LLM apps: <a href="https://docs.langchain.com/oss/python/langchain/overview">LangChain</a>, <a href="https://ai.pydantic.dev/">Pydantic AI</a>, <a href="https://dspy.ai/">DSPy</a></li>
+<li>Collab with communities like <a href="https://buildclub.ai">buildclub.ai</a> and its Indonesia WhatsApp group, <a href="https://s.id/BCINDO">s.id/BCINDO</a></li>
+</ul></section>
+<section class="card"><b>Visual Novel &amp; Creative</b>
+<ul>
+<li>Engines: <a href="https://renpy.org">Ren'Py</a>, <a href="https://github.com/pythonarcade/arcade">Arcade</a>, <a href="https://pygame-zero.readthedocs.io">Pygame Zero</a></li>
+<li>Image manipulation: <a href="https://python-pillow.org">Pillow</a>, <a href="https://github.com/danielgatis/rembg">rembg</a>, <a href="https://github.com/xinntao/Real-ESRGAN">Real-ESRGAN</a></li>
+<li>Character voice lines: <a href="https://github.com/OHF-Voice/piper1-gpl">Piper</a>, <a href="https://github.com/coqui-ai/TTS">Coqui TTS</a></li>
+<li>Music and MIDI: <a href="https://mido.readthedocs.io">mido</a>, <a href="https://github.com/cuthbertLab/music21">music21</a></li>
+<li>Video and audio editing: <a href="https://zulko.github.io/moviepy/">MoviePy</a>, <a href="https://github.com/jiaaro/pydub">pydub</a></li>
+<li>Animated sequences: <a href="https://manim-slides.eertmans.be/latest/manim_or_manimgl.html">Manim/ManimGL</a>, <a href="https://github.com/py5coding/py5">py5</a></li>
+<li>3D: <a href="https://docs.blender.org/api/current/">Blender (bpy)</a>, <a href="https://docs.pyvista.org/">PyVista</a>, <a href="https://github.com/isl-org/Open3D">Open3D</a>, <a href="https://docs.vtk.org/en/latest/getting_started/index.html">VTK</a></li>
+<li>CAD: <a href="https://cadquery.readthedocs.io/en/latest/">CadQuery</a>, <a href="https://build123d.readthedocs.io">build123d</a>, <a href="https://ezdxf.readthedocs.io">ezdxf</a>, <a href="https://pypi.org/project/solidpython2/">SolidPython2</a></li>
+<li>Fonts: <a href="https://fonttools.readthedocs.io">fontTools</a>, <a href="https://github.com/robotools/fontParts">fontParts</a>, <a href="https://github.com/harfbuzz/uharfbuzz">uharfbuzz</a>, <a href="https://github.com/rougier/freetype-py">freetype-py</a></li>
+<li>Collab with communities like <a href="https://vnproject.id">vnproject.id</a></li>
+</ul></section>
+</div>
+<p class="tg"><button id="tg" type="button"></button></p>
+</main>
+<p class="ai-disclosure">Built with AI assistance (Instinct and others). Not everything by Irvan Putra</p>
+<script>(function(){var d=document.documentElement,b=document.getElementById('tg');function cur(){return d.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}function lab(){b.textContent=cur()==='dark'?'\u2600 Light mode':'\u263E Dark mode'}b.onclick=function(){var n=cur()==='dark'?'light':'dark';d.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}lab()};lab()})()</script>
+</body></html>
