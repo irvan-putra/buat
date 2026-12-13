@@ -37,6 +37,8 @@ One line per item. The issues carry the detail; this file is the state of the si
 
 - **JVM page from feedback**: JMeter in Testing, Kafka named in Data pipelines, and four new rows - Security & identity (Keycloak, Spring Security, Shiro, Bouncy Castle, ZAP), CI (Jenkins, GoCD), Logging, Metrics & monitoring, Tracing. Issue #21.
 
+- **JVM page, Messaging row**: Kafka moved out of Data pipelines into a new Messaging row with RabbitMQ, ActiveMQ Artemis and Pulsar, after Endy Muhardin's note that Kafka competes with RabbitMQ. Kafka Streams stays in Data pipelines and Kafka stays in Big data. Issue #22.
+
 ## What is open
 
 - Nothing yet. The next change starts as an issue here.
