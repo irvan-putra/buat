@@ -29,6 +29,8 @@ One line per item. The issues carry the detail; this file is the state of the si
 
 - **Python page, Researcher card**: Polars added to the Analyze row. Issue #17.
 
+- **Python page, AI Builder card**: DeepSeek-OCR 2 added to the Computer vision row, under its published name. Issue #18.
+
 ## What is open
 
 - Nothing yet. The next change starts as an issue here.
