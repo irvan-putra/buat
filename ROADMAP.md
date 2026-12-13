@@ -13,6 +13,8 @@ One line per item. The issues carry the detail; this file is the state of the si
 - **MIT license**, copyright line with his name and the year, and the README points at it. Issue #6.
 - **Pages respond to the viewport**: the forced 1400 px width is gone and the cards stack below 900 px, so a phone gets the page at its own width. Issue #7.
 
+- **Each page links to itself** under its heading, with the text matching, while the hub points at itself and the top nav reaches all four. Issue #8.
+
 ## What is open
 
 - Nothing yet. The next change starts as an issue here.
