@@ -19,6 +19,8 @@ One line per item. The issues carry the detail; this file is the state of the si
 
 - **JVM page has four cards**, the fourth framed as Creative: the visual-novel wording came out and the rows stayed, because none of them is visual-novel-only. Issues #10 and #11.
 
+- **JVM Indonesia sits at the top** of the JVM page, under the address line, in the page's own muted style, and appears once. Issue #12.
+
 ## What is open
 
 - Nothing yet. The next change starts as an issue here.
