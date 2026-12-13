@@ -21,6 +21,8 @@ One line per item. The issues carry the detail; this file is the state of the si
 
 - **JVM Indonesia sits at the top** of the JVM page, under the address line, in the page's own muted style, and appears once. Issue #12.
 
+- **Each page names its own community**: JVM Indonesia, Python Indonesia and Jakarta Linux Users Group, one muted line under the address line with the group's own Telegram link. Issues #12 and #13.
+
 ## What is open
 
 - Nothing yet. The next change starts as an issue here.
