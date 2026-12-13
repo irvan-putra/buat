@@ -10,6 +10,9 @@ One line per item. The issues carry the detail; this file is the state of the si
 - **`/buat/linux`**: Developer, Server and infra, Researcher, Creative. Issue #5.
 - **Served from this repository at `vanipy.com/buat/`**, with the old `buat/` folder removed from `irvan-putra.github.io` so there is one copy. Issue #2.
 
+- **MIT license**, copyright line with his name and the year, and the README points at it. Issue #6.
+- **Pages respond to the viewport**: the forced 1400 px width is gone and the cards stack below 900 px, so a phone gets the page at its own width. Issue #7.
+
 ## What is open
 
 - Nothing yet. The next change starts as an issue here.

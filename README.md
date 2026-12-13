@@ -24,6 +24,10 @@ One self-contained file per page: its own CSS, its own theme toggle, no build
 step and no shared asset to break. Edit the file, push to `main`, and Pages
 publishes it. `index.html` is the hub; the three pages sit in their own folders.
 
+## License
+
+MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Irvan Putra.
+
 Every page carries the AI-disclosure footer the original page had, and
 [AI-DECLARATION.md](AI-DECLARATION.md) says what that means.
 
