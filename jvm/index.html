@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=1400">
+<meta name="color-scheme" content="light dark">
+<title>JVM Bisa Buat Apa?</title>
+<style>
+:root{--bg:#fff;--fg:#000;--card:#fff;--bd:#000;--link:#0000c8;--mute:#222}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#000;--fg:#fff;--card:#000;--bd:#fff;--link:#ffe14d;--mute:#ddd}}
+:root[data-theme=dark]{--bg:#000;--fg:#fff;--card:#000;--bd:#fff;--link:#ffe14d;--mute:#ddd;color-scheme:dark}
+:root[data-theme=light]{color-scheme:light}
+.tg{text-align:center;margin:1.2em 0 0}
+.tg button{font:inherit;font-size:.7em;font-weight:600;color:var(--fg);background:var(--card);border:3px solid var(--bd);border-radius:999px;padding:.35em 1.1em;cursor:pointer}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:600 clamp(18px,2.4vw,30px)/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:3vmin;min-width:1400px}
+nav{font-size:.6em;font-weight:500;margin-bottom:1em}
+a{color:var(--link);text-underline-offset:.15em}
+h1{font-size:clamp(32px,6vw,76px);margin:.2em 0 .1em;line-height:1.05}
+p.sub{margin:0 0 1em;color:var(--mute);font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:3vmin}
+.card{border:4px solid var(--bd);border-radius:16px;padding:2.5vmin;background:var(--card)}
+.card b{display:block;font-size:1.25em}
+ul{margin:.5em 0 0;padding-left:1.1em;font-weight:500;font-size:.75em}li{margin:.3em 0}
+.n{color:var(--mute);font-weight:500;font-size:.75em}
+.ai-disclosure{font:14px/1.5 system-ui,sans-serif;text-align:center;padding:12px 16px;margin:24px auto 0;max-width:70ch;color:var(--mute)}
+</style>
+<script>var t='dark';try{var x=localStorage.getItem('theme');if(x==='light'||x==='dark')t=x}catch(e){}document.documentElement.dataset.theme=t</script></head><body>
+<main>
+<nav><a href="../">buat</a> &middot; <a href="../python/">python</a> &middot; <b>jvm</b> &middot; <a href="../linux/">linux</a></nav>
+<h1>JVM Bisa Buat Apa?</h1>
+<p>Java, Kotlin, Scala, Clojure, Groovy: satu platform, banyak pekerjaan. <a href="https://vanipy.com/buat">vanipy.com/buat</a></p>
+<p class="n">* External platform, used from the JVM through a client.</p>
+<div class="grid">
+<section class="card"><b>Developer</b>
+<ul>
+<li>Build &amp; dependency: <a href="https://maven.apache.org/">Maven</a>, <a href="https://gradle.org/">Gradle</a>, <a href="https://www.scala-sbt.org/">sbt</a>, <a href="https://mill-build.org/">Mill</a>, <a href="https://bazel.build/">Bazel</a></li>
+<li>Backend services: <a href="https://spring.io/projects/spring-boot">Spring Boot</a>, <a href="https://quarkus.io/">Quarkus</a>, <a href="https://micronaut.io/">Micronaut</a>, <a href="https://ktor.io/">Ktor</a>, <a href="https://vertx.io/">Vert.x</a>, <a href="https://javalin.io/">Javalin</a>, <a href="https://http4k.org/">http4k</a></li>
+<li>Frontend web: <a href="https://vaadin.com/">Vaadin</a>, <a href="https://www.thymeleaf.org/">Thymeleaf</a>, <a href="https://jakarta.ee/specifications/faces/">Jakarta Faces</a>, <a href="https://www.zkoss.org/">ZK</a></li>
+<li>Desktop &amp; Android: <a href="https://openjfx.io/">JavaFX</a>, <a href="https://www.jetbrains.com/compose-multiplatform/">Compose Multiplatform</a>, <a href="https://docs.oracle.com/javase/tutorial/uiswing/">Swing</a>, <a href="https://developer.android.com/">Android SDK</a>, <a href="https://developer.android.com/develop/ui/compose">Jetpack Compose</a></li>
+<li>Data access: <a href="https://hibernate.org/">Hibernate</a>, <a href="https://www.jooq.org/">jOOQ</a>, <a href="https://www.jetbrains.com/exposed/">Exposed</a>, <a href="https://github.com/typelevel/doobie">Doobie</a>, <a href="https://flywaydb.org/">Flyway</a>, <a href="https://www.liquibase.com/">Liquibase</a></li>
+<li>Data pipelines: <a href="https://spark.apache.org/">Spark</a>, <a href="https://flink.apache.org/">Flink</a>, <a href="https://beam.apache.org/">Beam</a>, <a href="https://kafka.apache.org/documentation/streams/">Kafka Streams</a>, <a href="https://camel.apache.org/">Camel</a>, <a href="https://temporal.io/">Temporal</a>, <a href="https://camunda.com/">Camunda</a></li>
+<li>Testing: <a href="https://junit.org/">JUnit</a>, <a href="https://testcontainers.com/">Testcontainers</a>, <a href="https://assertj.github.io/doc/">AssertJ</a>, <a href="https://site.mockito.org/">Mockito</a>, <a href="https://kotest.io/">Kotest</a>, <a href="https://jqwik.net/">jqwik</a>, <a href="https://gatling.io/">Gatling</a>, <a href="https://openjdk.org/projects/code-tools/jmh/">JMH</a></li>
+<li>Runtime &amp; release: <a href="https://www.graalvm.org/">GraalVM</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/specs/man/jpackage.html">jpackage</a>, <a href="https://www.jbang.dev/">JBang</a></li>
+<li>Code quality: <a href="https://spotbugs.github.io/">SpotBugs</a>, <a href="https://errorprone.info/">Error Prone</a>, <a href="https://checkstyle.org/">Checkstyle</a>, <a href="https://pmd.github.io/">PMD</a>, <a href="https://www.jacoco.org/jacoco/">JaCoCo</a>, <a href="https://owasp.org/www-project-dependency-check/">OWASP Dependency-Check</a></li>
+<li>Network &amp; serialization: <a href="https://netty.io/">Netty</a>, <a href="https://github.com/square/okhttp">OkHttp</a>, <a href="https://github.com/square/retrofit">Retrofit</a>, <a href="https://github.com/FasterXML/jackson">Jackson</a>, <a href="https://kotlinlang.org/docs/serialization.html">kotlinx.serialization</a>, <a href="https://fabric8.io/">Fabric8 Kubernetes client</a></li>
+<li>Bots: <a href="https://github.com/discord-jda/JDA">JDA*</a>, <a href="https://javacord.org/">Javacord*</a>, <a href="https://github.com/rubenlagus/TelegramBots">TelegramBots*</a></li>
+<li>Infra scripts: <a href="https://www.pulumi.com/docs/iac/languages-sdks/java/">Pulumi*</a></li>
+</ul></section>
+<section class="card"><b>Researcher</b>
+<ul>
+<li>Big data: <a href="https://hadoop.apache.org/">Hadoop</a>, <a href="https://hive.apache.org/">Hive</a>, <a href="https://hbase.apache.org/">HBase</a>, <a href="https://cassandra.apache.org/">Cassandra</a>, <a href="https://kafka.apache.org/">Kafka</a>, <a href="https://spark.apache.org/">Spark</a>, <a href="https://flink.apache.org/">Flink</a></li>
+<li>Search: <a href="https://lucene.apache.org/">Lucene</a>, <a href="https://solr.apache.org/">Solr</a>, <a href="https://www.elastic.co/elasticsearch">Elasticsearch</a></li>
+<li>Language processing: <a href="https://opennlp.apache.org/">OpenNLP</a>, <a href="https://stanfordnlp.github.io/CoreNLP/">Stanford CoreNLP</a>, <a href="https://tika.apache.org/">Apache Tika</a>, <a href="https://dkpro.github.io/dkpro-core/">DKPro Core</a></li>
+<li>Statistics: <a href="https://hipparchus.org/">Hipparchus</a>, <a href="https://commons.apache.org/proper/commons-math/">Commons Math</a>, <a href="https://haifengl.github.io/">Smile</a>, <a href="https://jtablesaw.github.io/tablesaw/">Tablesaw</a></li>
+<li>Machine learning: <a href="https://ml.cms.waikato.ac.nz/weka/">Weka</a>, <a href="https://tribuo.org/">Tribuo</a>, <a href="https://djl.ai/">Deep Java Library</a>, <a href="https://deeplearning4j.konduit.ai/">Deeplearning4j</a>, <a href="https://github.com/JetBrains/KotlinDL">KotlinDL</a></li>
+<li>Charts: <a href="https://www.jfree.org/jfreechart/">JFreeChart</a>, <a href="https://knowm.org/open-source/xchart/">XChart</a></li>
+<li>Notebooks: <a href="https://zeppelin.apache.org/">Apache Zeppelin</a>, <a href="https://github.com/SpencerPark/IJava">IJava kernel</a></li>
+<li>Documents: <a href="https://pdfbox.apache.org/">Apache PDFBox</a>, <a href="https://asciidoctor.org/">Asciidoctor</a>, <a href="https://www.jabref.org/">JabRef</a></li>
+<li>Geospatial: <a href="https://github.com/locationtech/jts">JTS</a>, <a href="https://geotools.org/">GeoTools</a>, <a href="https://sis.apache.org/">Apache SIS</a></li>
+</ul></section>
+<section class="card"><b>AI Builder</b>
+<ul>
+<li>Model runtime: <a href="https://djl.ai/">DJL</a>, <a href="https://onnxruntime.ai/docs/get-started/with-java.html">ONNX Runtime*</a>, <a href="https://www.tensorflow.org/jvm">TensorFlow Java</a></li>
+<li>LLM apps: <a href="https://docs.langchain4j.dev/">LangChain4j</a>, <a href="https://docs.spring.io/spring-ai/reference/">Spring AI</a></li>
+<li>Classical ML: <a href="https://haifengl.github.io/">Smile</a>, <a href="https://tribuo.org/">Tribuo</a>, <a href="https://ml.cms.waikato.ac.nz/weka/">Weka</a></li>
+<li>Deep learning: <a href="https://deeplearning4j.konduit.ai/">Deeplearning4j</a>, <a href="https://github.com/JetBrains/KotlinDL">KotlinDL</a></li>
+<li>Vector search: <a href="https://lucene.apache.org/">Lucene</a>, <a href="https://www.elastic.co/elasticsearch">Elasticsearch</a>, <a href="https://solr.apache.org/">Solr</a></li>
+<li>Text &amp; documents: <a href="https://tika.apache.org/">Tika</a>, <a href="https://opennlp.apache.org/">OpenNLP</a>, <a href="https://stanfordnlp.github.io/CoreNLP/">CoreNLP</a></li>
+<li>Serving: <a href="https://quarkus.io/">Quarkus</a>, <a href="https://spring.io/projects/spring-boot">Spring Boot</a>, <a href="https://www.graalvm.org/">GraalVM native-image</a></li>
+<li>Community: <a href="https://t.me/JVMindonesia">JVM Indonesia</a></li>
+</ul></section>
+<section class="card"><b>Visual Novel &amp; Creative</b>
+<ul>
+<li>Game engines: <a href="https://libgdx.com/">libGDX</a>, <a href="https://jmonkeyengine.org/">jMonkeyEngine</a>, <a href="https://www.lwjgl.org/">LWJGL</a>, <a href="https://github.com/AlmasB/FXGL">FXGL</a></li>
+<li>Generative art: <a href="https://processing.org/">Processing</a>, <a href="https://openjfx.io/">JavaFX canvas</a></li>
+<li>Audio: <a href="https://github.com/JorenSix/TarsosDSP">TarsosDSP</a>, <a href="https://code.compartmental.net/minim/">Minim</a>, <a href="https://docs.oracle.com/javase/tutorial/sound/">Java Sound</a></li>
+<li>Video &amp; image: <a href="https://bytedeco.org/">JavaCV</a>, <a href="http://jcodec.org/">JCodec</a>, <a href="https://github.com/haraldk/TwelveMonkeys">TwelveMonkeys ImageIO</a>, <a href="https://github.com/rkalla/imgscalr">imgscalr</a></li>
+<li>3D: <a href="https://jmonkeyengine.org/">jMonkeyEngine</a>, <a href="https://www.lwjgl.org/">LWJGL</a>, <a href="https://jogamp.org/jogl/www/">JOGL</a></li>
+<li>Animation: <a href="https://openjfx.io/javadoc/21/javafx.graphics/javafx/animation/Transition.html">JavaFX transitions</a>, <a href="https://developer.android.com/jetpack/compose/animation">Compose animation</a></li>
+<li>Publishing: <a href="https://pdfbox.apache.org/">Apache PDFBox</a>, <a href="https://github.com/LibrePDF/OpenPDF">OpenPDF</a>, <a href="https://itextpdf.com/">iText*</a></li>
+<li>Community: <a href="https://vnproject.id">vnproject.id</a></li>
+</ul></section>
+</div>
+<p class="tg"><button id="tg" type="button"></button></p>
+</main>
+<p class="ai-disclosure">Built with AI assistance (Instinct and others). Not everything by Irvan Putra</p>
+<script>(function(){var d=document.documentElement,b=document.getElementById('tg');function cur(){return d.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}function lab(){b.textContent=cur()==='dark'?'\u2600 Light mode':'\u263E Dark mode'}b.onclick=function(){var n=cur()==='dark'?'light':'dark';d.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}lab()};lab()})()</script>
+</body></html>
