@@ -1,0 +1,22 @@
+# Roadmap
+
+One line per item. The issues carry the detail; this file is the state of the site.
+
+## What is built
+
+- **A hub at `/buat`** linking three pages, with the talk page it came from named as the origin. Issue #1.
+- **`/buat/python`**: the PyJogja lightning talk, "Python Bisa Buat Apa?", carried over word for word, same cards and same links. Issue #3.
+- **`/buat/jvm`**: Developer, Researcher, AI Builder, Visual Novel & Creative across Java, Kotlin, Scala, Clojure and Groovy. Issue #4.
+- **`/buat/linux`**: Developer, Server and infra, Researcher, Creative. Issue #5.
+- **Served from this repository at `vanipy.com/buat/`**, with the old `buat/` folder removed from `irvan-putra.github.io` so there is one copy. Issue #2.
+
+## What is open
+
+- Nothing yet. The next change starts as an issue here.
+
+## What is not built
+
+- No search across the three pages, no build step, and no shared stylesheet: each page carries its own CSS so it works alone.
+- No other languages yet. A page is added when there is something real to list, not to fill the grid.
+
+Built with AI assistance. Not everything has been reviewed by Irvan.

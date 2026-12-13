@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=1400">
+<meta name="color-scheme" content="light dark">
+<title>Bisa Buat Apa?</title>
+<style>
+:root{--bg:#fff;--fg:#000;--card:#fff;--bd:#000;--link:#0000c8;--mute:#222}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#000;--fg:#fff;--card:#000;--bd:#fff;--link:#ffe14d;--mute:#ddd}}
+:root[data-theme=dark]{--bg:#000;--fg:#fff;--card:#000;--bd:#fff;--link:#ffe14d;--mute:#ddd;color-scheme:dark}
+:root[data-theme=light]{color-scheme:light}
+.tg{text-align:center;margin:1.2em 0 0}
+.tg button{font:inherit;font-size:.7em;font-weight:600;color:var(--fg);background:var(--card);border:3px solid var(--bd);border-radius:999px;padding:.35em 1.1em;cursor:pointer}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:600 clamp(18px,2.4vw,30px)/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:3vmin;min-width:1400px}
+nav{font-size:.6em;font-weight:500;margin-bottom:1em}
+a{color:var(--link);text-underline-offset:.15em}
+h1{font-size:clamp(32px,6vw,76px);margin:.2em 0 .1em;line-height:1.05}
+p.sub{margin:0 0 1em;color:var(--mute);font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:3vmin}
+.card{border:4px solid var(--bd);border-radius:16px;padding:2.5vmin;background:var(--card)}
+.card b{display:block;font-size:1.25em}
+ul{margin:.5em 0 0;padding-left:1.1em;font-weight:500;font-size:.75em}li{margin:.3em 0}
+.n{color:var(--mute);font-weight:500;font-size:.75em}
+.ai-disclosure{font:14px/1.5 system-ui,sans-serif;text-align:center;padding:12px 16px;margin:24px auto 0;max-width:70ch;color:var(--mute)}
+
+.hub .card{display:block;text-decoration:none;color:inherit;padding:4vmin}
+.hub .card b{font-size:1.6em}
+.hub .card span{display:block;margin-top:.5em;font-weight:500;font-size:.7em}
+.hub .card:hover,.hub .card:focus{border-color:var(--link)}
+.hub .card .go{font-size:.6em;font-weight:600;margin-top:.8em;color:var(--link)}
+</style>
+<script>var t='dark';try{var x=localStorage.getItem('theme');if(x==='light'||x==='dark')t=x}catch(e){}document.documentElement.dataset.theme=t</script></head><body>
+<main>
+<h1>Bisa Buat Apa?</h1>
+<p>Karir &amp; hobi dari satu skill yang sama. <a href="https://vanipy.com/buat">vanipy.com/buat</a></p>
+<div class="grid hub">
+<a class="card" href="python/"><b>Python</b><span>Developer, peneliti, AI builder, visual novel &amp; kreatif.</span><span class="go">/buat/python &rarr;</span></a>
+<a class="card" href="jvm/"><b>JVM</b><span>Java, Kotlin, Scala, Clojure, Groovy. Backend, Android, data, AI.</span><span class="go">/buat/jvm &rarr;</span></a>
+<a class="card" href="linux/"><b>Linux</b><span>Developer, server &amp; infra, peneliti, kreatif.</span><span class="go">/buat/linux &rarr;</span></a>
+</div>
+<p class="n">Mulai sebagai satu halaman untuk lightning talk PyJogja, 5 Desember 2026: <i>Python Bisa Buat Apa?</i> Halaman Python masih isi yang sama, kata per kata.</p>
+<p class="tg"><button id="tg" type="button"></button></p>
+</main>
+<p class="ai-disclosure">Built with AI assistance (Instinct and others). Not everything by Irvan Putra</p>
+<script>(function(){var d=document.documentElement,b=document.getElementById('tg');function cur(){return d.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}function lab(){b.textContent=cur()==='dark'?'\u2600 Light mode':'\u263E Dark mode'}b.onclick=function(){var n=cur()==='dark'?'light':'dark';d.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}lab()};lab()})()</script>
+</body></html>
