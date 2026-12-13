@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=1400">
+<meta name="color-scheme" content="light dark">
+<title>Linux Bisa Buat Apa?</title>
+<style>
+:root{--bg:#fff;--fg:#000;--card:#fff;--bd:#000;--link:#0000c8;--mute:#222}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#000;--fg:#fff;--card:#000;--bd:#fff;--link:#ffe14d;--mute:#ddd}}
+:root[data-theme=dark]{--bg:#000;--fg:#fff;--card:#000;--bd:#fff;--link:#ffe14d;--mute:#ddd;color-scheme:dark}
+:root[data-theme=light]{color-scheme:light}
+.tg{text-align:center;margin:1.2em 0 0}
+.tg button{font:inherit;font-size:.7em;font-weight:600;color:var(--fg);background:var(--card);border:3px solid var(--bd);border-radius:999px;padding:.35em 1.1em;cursor:pointer}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:600 clamp(18px,2.4vw,30px)/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:3vmin;min-width:1400px}
+nav{font-size:.6em;font-weight:500;margin-bottom:1em}
+a{color:var(--link);text-underline-offset:.15em}
+h1{font-size:clamp(32px,6vw,76px);margin:.2em 0 .1em;line-height:1.05}
+p.sub{margin:0 0 1em;color:var(--mute);font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:3vmin}
+.card{border:4px solid var(--bd);border-radius:16px;padding:2.5vmin;background:var(--card)}
+.card b{display:block;font-size:1.25em}
+ul{margin:.5em 0 0;padding-left:1.1em;font-weight:500;font-size:.75em}li{margin:.3em 0}
+.n{color:var(--mute);font-weight:500;font-size:.75em}
+.ai-disclosure{font:14px/1.5 system-ui,sans-serif;text-align:center;padding:12px 16px;margin:24px auto 0;max-width:70ch;color:var(--mute)}
+</style>
+<script>var t='dark';try{var x=localStorage.getItem('theme');if(x==='light'||x==='dark')t=x}catch(e){}document.documentElement.dataset.theme=t</script></head><body>
+<main>
+<nav><a href="../">buat</a> &middot; <a href="../python/">python</a> &middot; <a href="../jvm/">jvm</a> &middot; <b>linux</b></nav>
+<h1>Linux Bisa Buat Apa?</h1>
+<p>Satu sistem operasi, dari terminal sampai server sampai studio. <a href="https://vanipy.com/buat">vanipy.com/buat</a></p>
+<p class="n">* External service or platform, used from Linux through a client.</p>
+<div class="grid">
+<section class="card"><b>Developer</b>
+<ul>
+<li>Shell: <a href="https://www.gnu.org/software/bash/">Bash</a>, <a href="https://www.zsh.org/">Zsh</a>, <a href="https://fishshell.com/">Fish</a>, <a href="https://www.nushell.sh/">Nushell</a></li>
+<li>Terminal: <a href="https://github.com/tmux/tmux">tmux</a>, <a href="https://zellij.dev/">Zellij</a>, <a href="https://sw.kovidgoyal.net/kitty/">kitty</a>, <a href="https://wezterm.org/">WezTerm</a>, <a href="https://alacritty.org/">Alacritty</a></li>
+<li>Editors: <a href="https://neovim.io/">Neovim</a>, <a href="https://www.gnu.org/software/emacs/">Emacs</a>, <a href="https://helix-editor.com/">Helix</a>, <a href="https://code.visualstudio.com/">VS Code</a></li>
+<li>Build: <a href="https://www.gnu.org/software/make/">GNU Make</a>, <a href="https://cmake.org/">CMake</a>, <a href="https://mesonbuild.com/">Meson</a>, <a href="https://ninja-build.org/">Ninja</a></li>
+<li>Toolchains: <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://llvm.org/">Clang/LLVM</a>, <a href="https://www.rust-lang.org/">Rust</a>, <a href="https://go.dev/">Go</a>, <a href="https://www.python.org/">Python</a>, <a href="https://nodejs.org/">Node.js</a></li>
+<li>Debug &amp; profile: <a href="https://sourceware.org/gdb/">GDB</a>, <a href="https://lldb.llvm.org/">LLDB</a>, <a href="https://strace.io/">strace</a>, <a href="https://perf.wiki.kernel.org/">perf</a>, <a href="https://valgrind.org/">Valgrind</a>, <a href="https://bpftrace.org/">bpftrace</a></li>
+<li>Text processing: <a href="https://github.com/BurntSushi/ripgrep">ripgrep</a>, <a href="https://www.gnu.org/software/sed/">sed</a>, <a href="https://www.gnu.org/software/gawk/">gawk</a>, <a href="https://jqlang.github.io/jq/">jq</a>, <a href="https://mikefarah.gitbook.io/yq">yq</a>, <a href="https://miller.readthedocs.io/">Miller</a>, <a href="https://github.com/junegunn/fzf">fzf</a>, <a href="https://github.com/sharkdp/fd">fd</a></li>
+<li>Shell quality: <a href="https://www.shellcheck.net/">ShellCheck</a>, <a href="https://github.com/mvdan/sh">shfmt</a>, <a href="https://github.com/bats-core/bats-core">bats-core</a></li>
+<li>Version control: <a href="https://git-scm.com/">Git</a>, <a href="https://jj-vcs.github.io/">Jujutsu</a>, <a href="https://www.mercurial-scm.org/">Mercurial</a>, <a href="https://git-lfs.com/">Git LFS</a></li>
+<li>Containers: <a href="https://docs.docker.com/">Docker</a>, <a href="https://podman.io/">Podman</a>, <a href="https://buildah.io/">Buildah</a>, <a href="https://containerd.io/">containerd</a>, <a href="https://kubernetes.io/">Kubernetes</a>, <a href="https://k3s.io/">k3s</a></li>
+<li>Packaging: <a href="https://www.debian.org/doc/debian-policy/">Debian packaging</a>, <a href="https://rpm.org/">RPM</a>, <a href="https://flatpak.org/">Flatpak</a>, <a href="https://appimage.org/">AppImage</a>, <a href="https://nixos.org/">Nix</a>, <a href="https://snapcraft.io/">Snapcraft</a></li>
+</ul></section>
+<section class="card"><b>Server &amp; infra</b>
+<ul>
+<li>Services: <a href="https://www.freedesktop.org/software/systemd/man/">systemd</a>, <a href="https://github.com/OpenRC/openrc">OpenRC</a>, <a href="http://smarden.org/runit/">runit</a></li>
+<li>Web &amp; proxy: <a href="https://nginx.org/">nginx</a>, <a href="https://caddyserver.com/">Caddy</a>, <a href="https://www.haproxy.org/">HAProxy</a>, <a href="https://traefik.io/">Traefik</a>, <a href="https://httpd.apache.org/">Apache httpd</a></li>
+<li>Databases: <a href="https://www.postgresql.org/">PostgreSQL</a>, <a href="https://mariadb.org/">MariaDB</a>, <a href="https://sqlite.org/">SQLite</a>, <a href="https://valkey.io/">Valkey</a>, <a href="https://clickhouse.com/">ClickHouse</a></li>
+<li>Storage &amp; backup: <a href="https://openzfs.org/">OpenZFS</a>, <a href="https://btrfs.readthedocs.io/">Btrfs</a>, <a href="https://rsync.samba.org/">rsync</a>, <a href="https://restic.net/">restic</a>, <a href="https://borgbackup.readthedocs.io/">Borg</a>, <a href="https://rclone.org/">rclone</a></li>
+<li>Virtualization: <a href="https://www.qemu.org/">QEMU</a>, <a href="https://docs.kernel.org/virt/kvm/index.html">KVM</a>, <a href="https://libvirt.org/">libvirt</a>, <a href="https://linuxcontainers.org/incus/">Incus</a>, <a href="https://www.proxmox.com/">Proxmox VE</a></li>
+<li>Config management: <a href="https://docs.ansible.com/">Ansible</a>, <a href="https://opentofu.org/">OpenTofu</a>, <a href="https://saltproject.io/">Salt</a>, <a href="https://www.puppet.com/">Puppet</a>, <a href="https://www.chef.io/">Chef</a></li>
+<li>Network: <a href="https://www.wireguard.com/">WireGuard</a>, <a href="https://netfilter.org/projects/nftables/">nftables</a>, <a href="https://www.openssh.com/">OpenSSH</a>, <a href="https://nlnetlabs.nl/projects/unbound/about/">Unbound</a>, <a href="https://thekelleys.org.uk/dnsmasq/doc.html">dnsmasq</a>, <a href="https://pi-hole.net/">Pi-hole</a>, <a href="https://adguard.com/adguard-home/overview.html">AdGuard Home</a>, <a href="https://tailscale.com/">Tailscale*</a></li>
+<li>Observability: <a href="https://prometheus.io/">Prometheus</a>, <a href="https://grafana.com/">Grafana</a>, <a href="https://grafana.com/oss/loki/">Loki</a>, <a href="https://www.netdata.cloud/">Netdata</a>, <a href="https://github.com/louislam/uptime-kuma">Uptime Kuma</a>, <a href="https://www.zabbix.com/">Zabbix</a></li>
+<li>Security: <a href="https://nmap.org/">nmap</a>, <a href="https://www.wireshark.org/">Wireshark</a>, <a href="https://www.tcpdump.org/">tcpdump</a>, <a href="https://docs.suricata.io/">Suricata</a>, <a href="https://zeek.org/">Zeek</a>, <a href="https://www.clamav.net/">ClamAV</a>, <a href="https://cisofy.com/lynis/">Lynis</a>, <a href="https://github.com/fail2ban/fail2ban">fail2ban</a></li>
+<li>File sharing: <a href="https://www.samba.org/">Samba</a>, <a href="https://linux-nfs.org/">NFS</a>, <a href="https://syncthing.net/">Syncthing</a>, <a href="https://min.io/">MinIO</a></li>
+</ul></section>
+<section class="card"><b>Researcher</b>
+<ul>
+<li>Languages: <a href="https://www.r-project.org/">R</a>, <a href="https://julialang.org/">Julia</a>, <a href="https://octave.org/">GNU Octave</a>, <a href="https://maxima.sourceforge.io/">Maxima</a>, <a href="https://www.sagemath.org/">SageMath</a></li>
+<li>HPC: <a href="https://slurm.schedmd.com/">Slurm</a>, <a href="https://www.open-mpi.org/">Open MPI</a>, <a href="https://www.openmp.org/">OpenMP</a>, <a href="https://apptainer.org/">Apptainer</a>, <a href="https://spack.io/">Spack</a>, <a href="https://easybuild.io/">EasyBuild</a></li>
+<li>Writing &amp; data: <a href="https://pandoc.org/">Pandoc</a>, <a href="https://quarto.org/">Quarto</a>, <a href="https://tug.org/texlive/">TeX Live</a>, <a href="https://typst.app/">Typst</a>, <a href="https://jupyter.org/">Jupyter</a>, <a href="https://www.zotero.org/">Zotero</a></li>
+<li>Scientific computing: <a href="https://root.cern/">ROOT</a>, <a href="https://www.gromacs.org/">GROMACS</a>, <a href="https://www.openfoam.org/">OpenFOAM</a>, <a href="https://www.paraview.org/">ParaView</a>, <a href="http://www.gnuplot.info/">gnuplot</a>, <a href="https://www.generic-mapping-tools.org/">GMT</a></li>
+<li>Bioinformatics: <a href="https://www.htslib.org/">SAMtools</a>, <a href="https://www.htslib.org/">BCFtools</a>, <a href="https://github.com/lh3/bwa">BWA</a>, <a href="https://www.nextflow.io/">Nextflow</a>, <a href="https://snakemake.github.io/">Snakemake</a></li>
+<li>GIS: <a href="https://gdal.org/">GDAL</a>, <a href="https://qgis.org/">QGIS</a>, <a href="https://grass.osgeo.org/">GRASS GIS</a>, <a href="https://proj.org/">PROJ</a></li>
+<li>Reproducibility: <a href="https://nixos.org/">Nix</a>, <a href="https://dvc.org/">DVC</a>, <a href="https://mlflow.org/">MLflow</a>, <a href="https://apptainer.org/">Apptainer containers</a></li>
+</ul></section>
+<section class="card"><b>Creative</b>
+<ul>
+<li>Video: <a href="https://ffmpeg.org/">FFmpeg</a>, <a href="https://kdenlive.org/">Kdenlive</a>, <a href="https://shotcut.org/">Shotcut</a>, <a href="https://obsproject.com/">OBS Studio</a>, <a href="https://www.blackmagicdesign.com/products/davinciresolve">DaVinci Resolve*</a></li>
+<li>Image: <a href="https://imagemagick.org/">ImageMagick</a>, <a href="https://www.gimp.org/">GIMP</a>, <a href="https://krita.org/">Krita</a>, <a href="https://inkscape.org/">Inkscape</a>, <a href="https://www.darktable.org/">Darktable</a>, <a href="https://rawtherapee.com/">RawTherapee</a></li>
+<li>Audio: <a href="https://pipewire.org/">PipeWire</a>, <a href="https://jackaudio.org/">JACK</a>, <a href="https://ardour.org/">Ardour</a>, <a href="https://www.audacityteam.org/">Audacity</a>, <a href="https://lmms.io/">LMMS</a>, <a href="https://musescore.org/">MuseScore</a>, <a href="https://lilypond.org/">LilyPond</a>, <a href="https://supercollider.github.io/">SuperCollider</a>, <a href="https://puredata.info/">Pure Data</a>, <a href="https://sox.sourceforge.net/">SoX</a></li>
+<li>3D &amp; CAD: <a href="https://www.blender.org/">Blender</a>, <a href="https://www.freecad.org/">FreeCAD</a>, <a href="https://openscad.org/">OpenSCAD</a>, <a href="https://www.kicad.org/">KiCad</a>, <a href="https://www.meshlab.net/">MeshLab</a></li>
+<li>Publishing: <a href="https://www.scribus.net/">Scribus</a>, <a href="https://fontforge.org/">FontForge</a>, <a href="https://potrace.sourceforge.net/">potrace</a>, <a href="https://graphviz.org/">Graphviz</a>, <a href="https://plantuml.com/">PlantUML</a>, <a href="https://pandoc.org/">Pandoc</a></li>
+<li>Games: <a href="https://godotengine.org/">Godot</a>, <a href="https://love2d.org/">LÖVE</a>, <a href="https://www.renpy.org/">Ren'Py</a></li>
+<li>Media from the web: <a href="https://github.com/yt-dlp/yt-dlp">yt-dlp*</a>, <a href="https://streamlink.github.io/">Streamlink*</a></li>
+</ul></section>
+</div>
+<p class="tg"><button id="tg" type="button"></button></p>
+</main>
+<p class="ai-disclosure">Built with AI assistance (Instinct and others). Not everything by Irvan Putra</p>
+<script>(function(){var d=document.documentElement,b=document.getElementById('tg');function cur(){return d.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}function lab(){b.textContent=cur()==='dark'?'\u2600 Light mode':'\u263E Dark mode'}b.onclick=function(){var n=cur()==='dark'?'light':'dark';d.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}lab()};lab()})()</script>
+</body></html>
