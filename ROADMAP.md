@@ -35,6 +35,8 @@ One line per item. The issues carry the detail; this file is the state of the si
 
 - **Python page, Developer card**: Anvil added to Frontend web after Reflex, hosted and full-stack, without the external-platform asterisk since that star means something else. Issue #20.
 
+- **JVM page from feedback**: JMeter in Testing, Kafka named in Data pipelines, and four new rows - Security & identity (Keycloak, Spring Security, Shiro, Bouncy Castle, ZAP), CI (Jenkins, GoCD), Logging, Metrics & monitoring, Tracing. Issue #21.
+
 ## What is open
 
 - Nothing yet. The next change starts as an issue here.
