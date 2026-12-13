@@ -15,6 +15,8 @@ One line per item. The issues carry the detail; this file is the state of the si
 
 - **Each page links to itself** under its heading, with the text matching, while the hub points at itself and the top nav reaches all four. Issue #8.
 
+- **vnproject.id only on the Python page**: the JVM page no longer lists it, and nothing replaced it. Issue #9.
+
 ## What is open
 
 - Nothing yet. The next change starts as an issue here.
