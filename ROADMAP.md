@@ -17,6 +17,8 @@ One line per item. The issues carry the detail; this file is the state of the si
 
 - **vnproject.id only on the Python page**: the JVM page no longer lists it, and nothing replaced it. Issue #9.
 
+- **JVM page has three cards**: the Visual Novel & Creative card came out whole, nothing took its place. Issue #10.
+
 ## What is open
 
 - Nothing yet. The next change starts as an issue here.
