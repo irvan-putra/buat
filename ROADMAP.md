@@ -33,6 +33,8 @@ One line per item. The issues carry the detail; this file is the state of the si
 
 - **Python page, Researcher card**: PyExcel added to Clean & explore data, for reading xls, xlsx, ods and csv through one API. Issue #19.
 
+- **Python page, Developer card**: Anvil added to Frontend web after Reflex, hosted and full-stack, without the external-platform asterisk since that star means something else. Issue #20.
+
 ## What is open
 
 - Nothing yet. The next change starts as an issue here.
