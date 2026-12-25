@@ -26,7 +26,7 @@ publishes it. `index.html` is the hub; the three pages sit in their own folders.
 
 ## License
 
-MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Irvan Putra.
+AGPL-3.0, see [LICENSE](LICENSE). Copyright (C) 2026 Irvan Putra.
 
 Every page carries the AI-disclosure footer the original page had, and
 [AI-DECLARATION.md](AI-DECLARATION.md) says what that means.
