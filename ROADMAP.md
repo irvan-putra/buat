@@ -49,5 +49,6 @@ One line per item. The issues carry the detail; this file is the state of the si
 
 - No search across the three pages, no build step, and no shared stylesheet: each page carries its own CSS so it works alone.
 - No other languages yet. A page is added when there is something real to list, not to fill the grid.
+- The theme toggle is measured in a browser: `tools/coverage.mjs` loads all four pages, presses the button and checks the theme, the label and the stored choice (28 of 48 ranges today, 7 of 12 per page). The localStorage failure path, a stored value that is neither light nor dark, and the prefers-color-scheme fallback are still unmeasured. Tracked as issue #24.
 
 Built with AI assistance. Not everything has been reviewed by Irvan.
