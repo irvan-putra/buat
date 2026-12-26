@@ -43,6 +43,8 @@ One line per item. The issues carry the detail; this file is the state of the si
 
 - Nothing yet. The next change starts as an issue here.
 
+- [#23 buat: one stylesheet for the four pages](https://github.com/irvan-putra/buat/issues/23)
+
 ## What is not built
 
 - No search across the three pages, no build step, and no shared stylesheet: each page carries its own CSS so it works alone.
