@@ -45,11 +45,11 @@ One line per item. The issues carry the detail; this file is the state of the si
 
 - [#23 buat: one stylesheet for the four pages](https://github.com/irvan-putra/buat/issues/23)
 
-**The pages**
+### The pages
 
 - [Buat: one stylesheet for the four pages](https://github.com/irvan-putra/buat/issues/23)
 
-**Coverage**
+### Coverage
 
 - [Coverage: measure each page's theme toggle in a real browser, and close the gap](https://github.com/irvan-putra/buat/issues/24)
 
