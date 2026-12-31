@@ -45,6 +45,14 @@ One line per item. The issues carry the detail; this file is the state of the si
 
 - [#23 buat: one stylesheet for the four pages](https://github.com/irvan-putra/buat/issues/23)
 
+**The pages**
+
+- [Buat: one stylesheet for the four pages](https://github.com/irvan-putra/buat/issues/23)
+
+**Coverage**
+
+- [Coverage: measure each page's theme toggle in a real browser, and close the gap](https://github.com/irvan-putra/buat/issues/24)
+
 ## What is not built
 
 - No search across the three pages, no build step, and no shared stylesheet: each page carries its own CSS so it works alone.
