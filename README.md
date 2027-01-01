@@ -2,8 +2,6 @@
 
 What you can build with a language or a platform: one page each, plain HTML.
 
-Live: https://vanipy.com/buat/
-
 - [Python](https://vanipy.com/buat/python/): the PyJogja lightning talk, "Python Bisa Buat Apa?"
 - [JVM](https://vanipy.com/buat/jvm/): Java, Kotlin, Scala, Clojure, Groovy
 - [Linux](https://vanipy.com/buat/linux/): the machine under all of it
